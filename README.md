@@ -7,7 +7,7 @@ This project is a starter template for building cross-platform applications usin
 - **Ionic Framework** for UI components and styling.
 - **Capacitor** for accessing native device features.
 - **ReactJS** for building modern, component-based UIs.
-- Cross-platform support: iOS, Android, and Web.
+- Cross-platform support: iOS, Android, and Web..
 
 ## Getting Started
 
